@@ -5,7 +5,7 @@
 // Your Calendly event link, copied from Calendly.
 // Example: "https://calendly.com/your-name/15min"
 // Until this is set, the booking section shows an "email me" message instead.
-const CALENDLY_URL = "";
+const CALENDLY_URL = "https://calendly.com/soorajshajan/30min";
 
 // Your LinkedIn page URL, e.g. "https://www.linkedin.com/in/your-name/".
 // Leave empty ("") to hide the LinkedIn icon.
